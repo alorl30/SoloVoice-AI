@@ -8,3 +8,6 @@ Installer/*.exe
 .vs/
 solovoice_tse_v2.json
 selfcheck_report.txt
+
+/SoloVoice_AI_Setup_v*.exe
+/Installer/verify-*.txt

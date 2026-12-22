@@ -17,12 +17,12 @@ public sealed record GitHubUpdateInfo(
     string RawReleaseNotes = "");
 
 /// <summary>
-/// Checks GitHub Releases (YulianSer/SoloVoice-AI) on startup, automatically downloads new SoloVoice_AI_Setup.exe
+/// Checks GitHub Releases (alorl30/SoloVoice-AI) on startup, automatically downloads new SoloVoice_AI_Setup.exe
 /// builds with progress reporting, and triggers seamless in-place silent updating while preserving voice profile & settings.
 /// </summary>
 public static class GitHubAutoUpdater
 {
-    public const string RepoOwner = "YulianSer";
+    public const string RepoOwner = "alorl30";
     public const string RepoName = "SoloVoice-AI";
     public const string LatestReleaseApiUrl = $"https://api.github.com/repos/{RepoOwner}/{RepoName}/releases/latest";
 

@@ -4,24 +4,22 @@ $instDir = $PSScriptRoot
 $stageDir = Join-Path $root 'InstallerStage'
 $ico = Join-Path $root 'SoloVoice.ico'
 
-$dotnetExe = 'dotnet'
-if (Test-Path "$env:USERPROFILE\.dotnet\dotnet.exe") {
-    $dotnetExe = "$env:USERPROFILE\.dotnet\dotnet.exe"
-}
+$dotnetExe = if ($env:DOTNET_EXE) { $env:DOTNET_EXE } else { 'dotnet' }
 
 Write-Host "1. Building SoloVoice AI (Release win-x64)..."
 & $dotnetExe build "$root\SoloVoice.csproj" -c Release
+if ($LASTEXITCODE -ne 0) { throw "SoloVoice build failed: $LASTEXITCODE" }
 
 Remove-Item $stageDir -Recurse -Force -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force -Path $stageDir | Out-Null
 
-Copy-Item "$root\bin\Release\net9.0-windows\win-x64\*" -Destination $stageDir -Recurse -Force
+Copy-Item "$root\bin\Release\net11.0-windows\win-x64\*" -Destination $stageDir -Recurse -Force
 Remove-Item "$stageDir\*.pdb", "$stageDir\*.lib", "$stageDir\selfcheck_report.txt" -Force -ErrorAction SilentlyContinue
 
 $csc = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 Write-Host "2. Compiling Uninstall.exe..."
 & $csc /nologo /target:winexe /optimize+ "/win32icon:$ico" "/out:$stageDir\Uninstall.exe" "$instDir\UninstallProgram.cs"
-
+if ($LASTEXITCODE -ne 0) { throw "Uninstaller build failed: $LASTEXITCODE" }
 $zipPath = Join-Path $instDir 'payload.zip'
 Remove-Item $zipPath -Force -ErrorAction SilentlyContinue
 Compress-Archive -Path "$stageDir\*" -DestinationPath $zipPath -CompressionLevel Optimal
@@ -37,7 +35,7 @@ Write-Host "3. Compiling single-file SoloVoice_AI_Setup.exe..."
     "/resource:$ico,SoloVoiceSetup.SoloVoice.ico" `
     "/out:$setupOut" `
     "$instDir\InstallerProgram.cs"
-
+if ($LASTEXITCODE -ne 0) { throw "Installer build failed: $LASTEXITCODE" }
 Remove-Item $zipPath -Force -ErrorAction SilentlyContinue
 $versionedOut = Join-Path $root 'SoloVoice_AI_Setup_v1.0.15.exe'
 Copy-Item $setupOut -Destination $versionedOut -Force

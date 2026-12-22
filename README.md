@@ -40,7 +40,7 @@ Built for daily calls, streaming, and gaming, it runs locally on CPU at **~2% us
 * **One-Click Voice Changer (12 Presets):** Instant pre-tuned voice effects (including *Radio Broadcaster*, *High Voice*, *Vintage Phone*, *Haunting Ghost*, and more) with no complicated sliders.
 * **Automatic Online Updates & Smart Installer:**
   * Checks GitHub Releases on launch, downloads new versions automatically with live progress, silently updates binaries in-place, and restarts without losing your voice profile or settings (with a *Later* option).
-  * Automatically checks for **.NET Desktop Runtime 9.0 (x64)** and downloads/configures the **VB-Cable** virtual audio driver on first launch.
+  * Automatically checks for **.NET Desktop Runtime 11.0 (x64)** and downloads/configures the **VB-Cable** virtual audio driver on first launch.
   * Running `SoloVoice_AI_Setup.exe` manually over an existing installation also triggers **Update Mode** without wiping your data.
 * **Global Hotkeys & Bottom HUD Overlay:** Bind custom background shortcuts in **⚙ Settings** to toggle Voice Isolation ON/OFF or jump straight to *Maximum*, *Balanced*, or *Gentle* mode, complete with a non-intrusive, click-through translucent OSD pill at the bottom of the screen.
 * **Direct Voicemeeter Audio SDK Integration (`⚙ Settings`):** Users of **Voicemeeter** (*Standard*, *Banana*, or *Potato*) can enable direct in-mixer DSP via the official **Voicemeeter Remote Audio Callback API** on Hardware Input `Strip #1–#5` with automatic `Patch.insert` routing—no virtual audio cable needed.
@@ -51,7 +51,8 @@ Built for daily calls, streaming, and gaming, it runs locally on CPU at **~2% us
 ### Requirements
 
 * **OS:** Windows 10 / 11 (x64)
-* **Runtime:** .NET Desktop Runtime 9.0 (x64) (installed automatically by the setup)
+* **Runtime:** .NET Desktop Runtime 11.0 (x64) (installed automatically by the setup)
+* **Build:** .NET 11 SDK 11.0.101 or a newer compatible stable SDK; run `Installer/build_installer.ps1` on Windows. This fork checks releases from `alorl30/SoloVoice-AI`, not upstream, to avoid reverting to a .NET 9 build.
 
 ### Installation & Quick Start
 
@@ -108,7 +109,7 @@ Free code signing provided by [SignPath.io](https://signpath.io/), using a certi
 * **Модулятор голоса в 1 клик (12 пресетов):** Готовые сбалансированные эффекты (*Радиоведущий*, *Высокий голос*, *Старый телефон*, *Призрак* и др.) без громоздких ползунков.
 * **Автоматические онлайн-обновления и умный установщик:**
   * При запуске программа сама проверяет выход новых релизов на GitHub, скачивает свежий `SoloVoice_AI_Setup.exe` с индикатором загрузки, тихо обновляет файлы на месте и перезапускается с сохранением вашего голосового профиля и настроек (есть кнопка «Позже»).
-  * Установщик сам проверяет наличие **.NET Desktop Runtime 9.0 (x64)**, а при первом запуске программа автоматически скачивает и настраивает драйвер **VB-Cable**.
+  * Установщик сам проверяет наличие **.NET Desktop Runtime 11.0 (x64)**, а при первом запуске программа автоматически скачивает и настраивает драйвер **VB-Cable**.
   * Ручной запуск `SoloVoice_AI_Setup.exe` поверх установленной программы также включает **режим обновления** без потери данных.
 * **Глобальные горячие клавиши и всплывающий индикатор (OSD):** В окне **«⚙ Настройки»** можно назначить комбинации клавиш на быстрое включение/выключение фильтра и прямое переключение режимов (*Максимум*, *Сбалансированный*, *Мягкий*) с полупрозрачным уведомлением внизу экрана поверх окон без потери фокуса.
 * **Прямая интеграция с Voicemeeter Audio SDK (`⚙ Настройки`):** Пользователи **Voicemeeter** (*Standard*, *Banana*, *Potato*) могут включить прямую обработку входной полосы `Strip #1–#5` внутри самого микшера через официальный **Voicemeeter Remote Audio Callback API** без виртуального кабеля VB-Cable.
@@ -119,7 +120,8 @@ Free code signing provided by [SignPath.io](https://signpath.io/), using a certi
 ### Требования
 
 * **ОС:** Windows 10 / 11 (x64)
-* **Компоненты:** .NET Desktop Runtime 9.0 (x64) (устанавливается автоматически через установщик)
+* **Компоненты:** .NET Desktop Runtime 11.0 (x64) (устанавливается автоматически через установщик)
+* **Сборка:** .NET 11 SDK 11.0.101 или более новый совместимый стабильный SDK; скрипт `Installer/build_installer.ps1` в Windows. Этот форк проверяет релизы `alorl30/SoloVoice-AI`, а не исходного проекта, чтобы не вернуться к сборке на .NET 9.
 
 ### Установка и быстрый старт
 

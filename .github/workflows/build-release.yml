@@ -18,10 +18,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup .NET 9.0 SDK
+      - name: Setup .NET 11.0 SDK
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: "9.0.x"
+          dotnet-version: "11.0.x"
 
       - name: Build application and single-file Setup
         shell: pwsh
@@ -31,8 +31,10 @@ jobs:
       - name: Run self-checks (--check and --verify)
         shell: pwsh
         run: |
-          .\bin\Release\net9.0-windows\win-x64\SoloVoice.exe --check
-          .\Installer\SoloVoice_AI_Setup.exe --verify
+          $app = Start-Process -FilePath .\bin\Release\net11.0-windows\win-x64\SoloVoice.exe -ArgumentList --check -Wait -PassThru -WindowStyle Hidden
+          if ($app.ExitCode -ne 0) { throw "App self-check failed: $($app.ExitCode)" }
+          $setup = Start-Process -FilePath .\Installer\SoloVoice_AI_Setup.exe -ArgumentList --verify -Wait -PassThru -WindowStyle Hidden
+          if ($setup.ExitCode -ne 0) { throw "Installer verification failed: $($setup.ExitCode)" }
 
       - name: Compute SHA-256 checksums
         shell: pwsh

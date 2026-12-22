@@ -380,32 +380,32 @@ namespace SoloVoiceSetup
                 "Seol SoloVoice AI tar éis na suiteála", "Запустить SoloVoice AI после установки"
             };
             d["chk_dotnet"] = new string[] {
-                "Install Microsoft .NET 9.0 Desktop Runtime (required)",
-                "Встановити Microsoft .NET 9.0 Desktop Runtime (необхідно для роботи)",
-                "Nainstalovat Microsoft .NET 9.0 Desktop Runtime (vyžadováno)",
-                "Nainštalovať Microsoft .NET 9.0 Desktop Runtime (vyžadované)",
-                "Zainstaluj Microsoft .NET 9.0 Desktop Runtime (wymagane)",
-                "Microsoft .NET 9.0 Desktop Runtime installieren (erforderlich)",
-                "Installer Microsoft .NET 9.0 Desktop Runtime (requis)",
-                "Instalar Microsoft .NET 9.0 Desktop Runtime (obligatorio)",
-                "Installa Microsoft .NET 9.0 Desktop Runtime (richiesto)",
-                "Instalar Microsoft .NET 9.0 Desktop Runtime (necessário)",
-                "Microsoft .NET 9.0 Desktop Runtime installeren (vereist)",
-                "Instalează Microsoft .NET 9.0 Desktop Runtime (necesar)",
-                "Microsoft .NET 9.0 Desktop Runtime telepítése (szükséges)",
-                "Εγκατάσταση Microsoft .NET 9.0 Desktop Runtime (απαιτείται)",
-                "Инсталирай Microsoft .NET 9.0 Desktop Runtime (задължително)",
-                "Instaliraj Microsoft .NET 9.0 Desktop Runtime (obavezno)",
-                "Namesti Microsoft .NET 9.0 Desktop Runtime (zahtevano)",
-                "Įdiegti Microsoft .NET 9.0 Desktop Runtime (būtina)",
-                "Instalēt Microsoft .NET 9.0 Desktop Runtime (nepieciešams)",
-                "Installi Microsoft .NET 9.0 Desktop Runtime (nõutav)",
-                "Asenna Microsoft .NET 9.0 Desktop Runtime (vaaditaan)",
-                "Installera Microsoft .NET 9.0 Desktop Runtime (krävs)",
-                "Installer Microsoft .NET 9.0 Desktop Runtime (påkrævet)",
-                "Installa Microsoft .NET 9.0 Desktop Runtime (meħtieġ)",
-                "Suiteáil Microsoft .NET 9.0 Desktop Runtime (riachtanach)",
-                "Установить Microsoft .NET 9.0 Desktop Runtime (необходимо для работы)"
+                "Install Microsoft .NET 11.0 Desktop Runtime (required)",
+                "Встановити Microsoft .NET 11.0 Desktop Runtime (необхідно для роботи)",
+                "Nainstalovat Microsoft .NET 11.0 Desktop Runtime (vyžadováno)",
+                "Nainštalovať Microsoft .NET 11.0 Desktop Runtime (vyžadované)",
+                "Zainstaluj Microsoft .NET 11.0 Desktop Runtime (wymagane)",
+                "Microsoft .NET 11.0 Desktop Runtime installieren (erforderlich)",
+                "Installer Microsoft .NET 11.0 Desktop Runtime (requis)",
+                "Instalar Microsoft .NET 11.0 Desktop Runtime (obligatorio)",
+                "Installa Microsoft .NET 11.0 Desktop Runtime (richiesto)",
+                "Instalar Microsoft .NET 11.0 Desktop Runtime (necessário)",
+                "Microsoft .NET 11.0 Desktop Runtime installeren (vereist)",
+                "Instalează Microsoft .NET 11.0 Desktop Runtime (necesar)",
+                "Microsoft .NET 11.0 Desktop Runtime telepítése (szükséges)",
+                "Εγκατάσταση Microsoft .NET 11.0 Desktop Runtime (απαιτείται)",
+                "Инсталирай Microsoft .NET 11.0 Desktop Runtime (задължително)",
+                "Instaliraj Microsoft .NET 11.0 Desktop Runtime (obavezno)",
+                "Namesti Microsoft .NET 11.0 Desktop Runtime (zahtevano)",
+                "Įdiegti Microsoft .NET 11.0 Desktop Runtime (būtina)",
+                "Instalēt Microsoft .NET 11.0 Desktop Runtime (nepieciešams)",
+                "Installi Microsoft .NET 11.0 Desktop Runtime (nõutav)",
+                "Asenna Microsoft .NET 11.0 Desktop Runtime (vaaditaan)",
+                "Installera Microsoft .NET 11.0 Desktop Runtime (krävs)",
+                "Installer Microsoft .NET 11.0 Desktop Runtime (påkrævet)",
+                "Installa Microsoft .NET 11.0 Desktop Runtime (meħtieġ)",
+                "Suiteáil Microsoft .NET 11.0 Desktop Runtime (riachtanach)",
+                "Установить Microsoft .NET 11.0 Desktop Runtime (необходимо для работы)"
             };
             d["btn_finish"] = new string[] {
                 "Finish ✔", "Готово ✔", "Dokončit ✔", "Dokončiť ✔", "Zakończ ✔", "Fertig ✔", "Terminer ✔", "Finalizar ✔",
@@ -495,22 +495,22 @@ namespace SoloVoiceSetup
                 "Suiteáil á hullmhú...", "Подготовка к установке..."
             };
             d["st_dl_net"] = new string[] {
-                "Downloading Microsoft .NET 9.0 Desktop Runtime...", "Завантаження Microsoft .NET 9.0 Desktop Runtime...", "Stahování Microsoft .NET 9.0 Desktop Runtime...", "Sťahovanie Microsoft .NET 9.0 Desktop Runtime...",
-                "Pobieranie Microsoft .NET 9.0 Desktop Runtime...", "Microsoft .NET 9.0 Desktop Runtime wird geladen...", "Téléchargement de .NET 9.0 Desktop Runtime...", "Descargando .NET 9.0 Desktop Runtime...",
-                "Download di .NET 9.0 Desktop Runtime...", "A transferir .NET 9.0 Desktop Runtime...", ".NET 9.0 Desktop Runtime downloaden...", "Se descarcă .NET 9.0 Desktop Runtime...",
-                ".NET 9.0 Desktop Runtime letöltése...", "Λήψη Microsoft .NET 9.0 Desktop Runtime...", "Изтегляне на .NET 9.0 Desktop Runtime...", "Preuzimanje .NET 9.0 Desktop Runtime...",
-                "Prenašanje .NET 9.0 Desktop Runtime...", "Atsiunčiama .NET 9.0 Desktop Runtime...", "Lejupielādē .NET 9.0 Desktop Runtime...", ".NET 9.0 Desktop Runtime allalaadimine...",
-                "Ladataan Microsoft .NET 9.0 Desktop Runtime...", "Laddar ner .NET 9.0 Desktop Runtime...", "Henter .NET 9.0 Desktop Runtime...", "Qed iniżżel .NET 9.0 Desktop Runtime...",
-                ".NET 9.0 Desktop Runtime á íoslódáil...", "Загрузка Microsoft .NET 9.0 Desktop Runtime..."
+                "Downloading Microsoft .NET 11.0 Desktop Runtime...", "Завантаження Microsoft .NET 11.0 Desktop Runtime...", "Stahování Microsoft .NET 11.0 Desktop Runtime...", "Sťahovanie Microsoft .NET 11.0 Desktop Runtime...",
+                "Pobieranie Microsoft .NET 11.0 Desktop Runtime...", "Microsoft .NET 11.0 Desktop Runtime wird geladen...", "Téléchargement de .NET 11.0 Desktop Runtime...", "Descargando .NET 11.0 Desktop Runtime...",
+                "Download di .NET 11.0 Desktop Runtime...", "A transferir .NET 11.0 Desktop Runtime...", ".NET 11.0 Desktop Runtime downloaden...", "Se descarcă .NET 11.0 Desktop Runtime...",
+                ".NET 11.0 Desktop Runtime letöltése...", "Λήψη Microsoft .NET 11.0 Desktop Runtime...", "Изтегляне на .NET 11.0 Desktop Runtime...", "Preuzimanje .NET 11.0 Desktop Runtime...",
+                "Prenašanje .NET 11.0 Desktop Runtime...", "Atsiunčiama .NET 11.0 Desktop Runtime...", "Lejupielādē .NET 11.0 Desktop Runtime...", ".NET 11.0 Desktop Runtime allalaadimine...",
+                "Ladataan Microsoft .NET 11.0 Desktop Runtime...", "Laddar ner .NET 11.0 Desktop Runtime...", "Henter .NET 11.0 Desktop Runtime...", "Qed iniżżel .NET 11.0 Desktop Runtime...",
+                ".NET 11.0 Desktop Runtime á íoslódáil...", "Загрузка Microsoft .NET 11.0 Desktop Runtime..."
             };
             d["st_inst_net"] = new string[] {
-                "Installing .NET 9.0 Desktop Runtime...", "Встановлення .NET 9.0 Desktop Runtime...", "Instalace .NET 9.0 Desktop Runtime...", "Inštalácia .NET 9.0 Desktop Runtime...",
-                "Instalowanie .NET 9.0 Desktop Runtime...", ".NET 9.0 Desktop Runtime wird installiert...", "Installation de .NET 9.0 Desktop Runtime...", "Instalando .NET 9.0 Desktop Runtime...",
-                "Installazione di .NET 9.0 Desktop Runtime...", "A instalar .NET 9.0 Desktop Runtime...", ".NET 9.0 Desktop Runtime installeren...", "Se instalează .NET 9.0 Desktop Runtime...",
-                ".NET 9.0 Desktop Runtime telepítése...", "Εγκατάσταση .NET 9.0 Desktop Runtime...", "Инсталиране на .NET 9.0 Desktop Runtime...", "Instaliranje .NET 9.0 Desktop Runtime...",
-                "Nameščanje .NET 9.0 Desktop Runtime...", "Diegiama .NET 9.0 Desktop Runtime...", "Instalē .NET 9.0 Desktop Runtime...", ".NET 9.0 Desktop Runtime installimine...",
-                "Asennetaan .NET 9.0 Desktop Runtime...", "Installerar .NET 9.0 Desktop Runtime...", "Installerer .NET 9.0 Desktop Runtime...", "Qed jinstalla .NET 9.0 Desktop Runtime...",
-                ".NET 9.0 Desktop Runtime á shuiteáil...", "Установка .NET 9.0 Desktop Runtime..."
+                "Installing .NET 11.0 Desktop Runtime...", "Встановлення .NET 11.0 Desktop Runtime...", "Instalace .NET 11.0 Desktop Runtime...", "Inštalácia .NET 11.0 Desktop Runtime...",
+                "Instalowanie .NET 11.0 Desktop Runtime...", ".NET 11.0 Desktop Runtime wird installiert...", "Installation de .NET 11.0 Desktop Runtime...", "Instalando .NET 11.0 Desktop Runtime...",
+                "Installazione di .NET 11.0 Desktop Runtime...", "A instalar .NET 11.0 Desktop Runtime...", ".NET 11.0 Desktop Runtime installeren...", "Se instalează .NET 11.0 Desktop Runtime...",
+                ".NET 11.0 Desktop Runtime telepítése...", "Εγκατάσταση .NET 11.0 Desktop Runtime...", "Инсталиране на .NET 11.0 Desktop Runtime...", "Instaliranje .NET 11.0 Desktop Runtime...",
+                "Nameščanje .NET 11.0 Desktop Runtime...", "Diegiama .NET 11.0 Desktop Runtime...", "Instalē .NET 11.0 Desktop Runtime...", ".NET 11.0 Desktop Runtime installimine...",
+                "Asennetaan .NET 11.0 Desktop Runtime...", "Installerar .NET 11.0 Desktop Runtime...", "Installerer .NET 11.0 Desktop Runtime...", "Qed jinstalla .NET 11.0 Desktop Runtime...",
+                ".NET 11.0 Desktop Runtime á shuiteáil...", "Установка .NET 11.0 Desktop Runtime..."
             };
             d["st_upd_files"] = new string[] {
                 "Updating application files...", "Оновлення файлів програми...", "Aktualizace souborů aplikace...", "Aktualizácia súborov aplikácie...",
@@ -619,13 +619,15 @@ namespace SoloVoiceSetup
         {
             if (args != null && args.Any(a => string.Equals(a, "--verify", StringComparison.OrdinalIgnoreCase)))
             {
+                if (!RuntimeDetector.VerifyVersionRules())
+                    return 6;
                 if (!SetupLoc.VerifyTable())
                 {
                     Console.Error.WriteLine("ERROR: SetupLoc 26-language table incomplete!");
                     return 5;
                 }
                 string ver;
-                bool hasNet9 = RuntimeDetector.IsDotNet9DesktopInstalled(out ver);
+                bool hasNet11 = RuntimeDetector.IsDotNet11DesktopInstalled(out ver);
                 string exDir, exVer, sLang;
                 bool hasExisting = DetectExistingInstallation(out exDir, out exVer, out sLang);
                 using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream("SoloVoiceSetup.payload.zip"))
@@ -635,9 +637,20 @@ namespace SoloVoiceSetup
                         Console.Error.WriteLine("ERROR: Embedded payload.zip missing!");
                         return 2;
                     }
+                    using (var archive = new ZipArchive(s, ZipArchiveMode.Read, true))
+                    {
+                        var config = archive.GetEntry("SoloVoice.runtimeconfig.json");
+                        if (config == null) return 7;
+                        using (var reader = new StreamReader(config.Open()))
+                        {
+                            string json = reader.ReadToEnd();
+                            if (!json.Contains("\"net11.0\"") || !json.Contains("Microsoft.WindowsDesktop.App"))
+                                return 7;
+                        }
+                    }
                     Console.WriteLine(string.Format(
-                        "[Setup Verify] OK! Version={0} | Payload={1:F2} MB | DotNet9Installed={2} ({3}) | UpdateMode={4} ({5}) | Languages={6}",
-                        AppVersion, s.Length / 1048576.0, hasNet9, ver ?? "none", hasExisting, exDir ?? "fresh", SetupLoc.Languages.Length));
+                        "[Setup Verify] OK! Version={0} | Payload={1:F2} MB | DotNet11Installed={2} ({3}) | UpdateMode={4} ({5}) | Languages={6}",
+                        AppVersion, s.Length / 1048576.0, hasNet11, ver ?? "none", hasExisting, exDir ?? "fresh", SetupLoc.Languages.Length));
                 }
                 return 0;
             }
@@ -706,6 +719,11 @@ namespace SoloVoiceSetup
 
                 if (string.IsNullOrWhiteSpace(targetDir))
                     return 3;
+
+                // A framework-dependent upgrade must not replace a working installation without its required runtime.
+                string runtimeVersion;
+                if (!RuntimeDetector.IsDotNet11DesktopInstalled(out runtimeVersion))
+                    return 6;
 
                 if (waitPid > 0)
                 {
@@ -1032,12 +1050,18 @@ namespace SoloVoiceSetup
         private static bool IsSupportedMajor(string ver)
         {
             if (string.IsNullOrEmpty(ver)) return false;
-            int dot = ver.IndexOf('.');
-            int major;
-            return int.TryParse(dot > 0 ? ver.Substring(0, dot) : ver, out major) && major >= 9;
+            Version version;
+            return Version.TryParse(ver, out version) && version.Major >= 11 && version.Build >= 0;
         }
 
-        public static bool IsDotNet9DesktopInstalled(out string detectedVersion)
+        internal static bool VerifyVersionRules()
+        {
+            return !IsSupportedMajor("9.0.23") && !IsSupportedMajor("10.0.16")
+                && !IsSupportedMajor("11.0.0-rc.1") && !IsSupportedMajor("11")
+                && IsSupportedMajor("11.0.1") && IsSupportedMajor("12.0.0");
+        }
+
+        public static bool IsDotNet11DesktopInstalled(out string detectedVersion)
         {
             detectedVersion = null;
             try
@@ -1092,7 +1116,7 @@ namespace SoloVoiceSetup
 
     internal sealed class SetupForm : Form
     {
-        private const string DotNet9InstallerUrl = "https://aka.ms/dotnet/9.0/windowsdesktop-runtime-win-x64.exe";
+        private const string DotNet11InstallerUrl = "https://aka.ms/dotnet/11.0/windowsdesktop-runtime-win-x64.exe";
 
         private readonly Color BgDeep = Color.FromArgb(11, 15, 23);
         private readonly Color BgCard = Color.FromArgb(19, 26, 40);
@@ -1138,7 +1162,7 @@ namespace SoloVoiceSetup
             _existingVersion = existingVersion;
 
             string ver;
-            _dotNetAlreadyInstalled = RuntimeDetector.IsDotNet9DesktopInstalled(out ver);
+            _dotNetAlreadyInstalled = RuntimeDetector.IsDotNet11DesktopInstalled(out ver);
 
             int formHeight;
             if (_isUpdateMode)
@@ -1298,7 +1322,7 @@ namespace SoloVoiceSetup
 
             curY += 110;
 
-            // Card 2: Shown ONLY if .NET 9.0 Desktop Runtime is NOT installed
+            // Card 2: Shown ONLY if .NET 11.0 Desktop Runtime is NOT installed
             if (!_dotNetAlreadyInstalled)
             {
                 var netCard = CreateCard(24, curY, 572, 66);
@@ -1563,10 +1587,10 @@ namespace SoloVoiceSetup
 
                 if (needDotNet)
                 {
-                    string tempRuntimeExe = Path.Combine(Path.GetTempPath(), "windowsdesktop-runtime-9.0-win-x64.exe");
+                    string tempRuntimeExe = Path.Combine(Path.GetTempPath(), "windowsdesktop-runtime-11.0-win-x64.exe");
                     SetStatus(L("st_dl_net"), 10);
 
-                    await DownloadFileWithProgressAsync(DotNet9InstallerUrl, tempRuntimeExe, 10, 50);
+                    await DownloadFileWithProgressAsync(DotNet11InstallerUrl, tempRuntimeExe, 10, 50);
 
                     SetStatus(L("st_inst_net"), 52);
 
@@ -1591,9 +1615,13 @@ namespace SoloVoiceSetup
 
                     if (exitCode != 0 && exitCode != 1638 && exitCode != 3010)
                     {
-                        throw new Exception(".NET 9.0 Desktop Runtime installation failed (code " + exitCode + ").");
+                        throw new Exception(".NET 11.0 Desktop Runtime installation failed (code " + exitCode + ").");
                     }
                 }
+
+                string detectedRuntime;
+                if (!RuntimeDetector.IsDotNet11DesktopInstalled(out detectedRuntime))
+                    throw new Exception("Microsoft .NET 11.0 Windows Desktop Runtime (x64) is required before installing SoloVoice AI.");
 
                 SetStatus(_isUpdateMode ? L("st_upd_files") : L("st_ext_files"), 60);
                 await Task.Run(() => ExtractEmbeddedPayload(targetDir));
@@ -1735,7 +1763,7 @@ namespace SoloVoiceSetup
                 int mapped = startProg + (endProg - startProg) * e.ProgressPercentage / 100;
                 double mbRecv = e.BytesReceived / 1048576.0;
                 double mbTotal = e.TotalBytesToReceive > 0 ? e.TotalBytesToReceive / 1048576.0 : 58.0;
-                SetStatus(string.Format(".NET 9.0 Runtime: {0}% ({1:F1} / {2:F1} MB)", e.ProgressPercentage, mbRecv, mbTotal), mapped);
+                SetStatus(string.Format(".NET 11.0 Runtime: {0}% ({1:F1} / {2:F1} MB)", e.ProgressPercentage, mbRecv, mbTotal), mapped);
             };
 
             wc.DownloadFileCompleted += (s, e) =>
