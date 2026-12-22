@@ -1635,22 +1635,14 @@ namespace SoloVoiceSetup
                 string desktopLnk = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), "SoloVoice AI.lnk");
                 string startMenuLnk = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), "SoloVoice AI.lnk");
 
-                if (_isUpdateMode)
-                {
-                    if (File.Exists(desktopLnk))
-                        CreateShortcut(desktopLnk, _installedExePath, targetDir, iconPath, desc);
-                    if (File.Exists(startMenuLnk))
-                        CreateShortcut(startMenuLnk, _installedExePath, targetDir, iconPath, desc);
-                }
-                else
-                {
-                    if (createDesktop)
-                        CreateShortcut(desktopLnk, _installedExePath, targetDir, iconPath, desc);
-                    if (createStartMenu)
-                        CreateShortcut(startMenuLnk, _installedExePath, targetDir, iconPath, desc);
-                }
-
+                // Register the installed application before attempting optional shell shortcuts.
                 RegisterUninstaller(targetDir, iconPath);
+                var shortcutWarnings = new List<string>();
+                if ((_isUpdateMode && File.Exists(desktopLnk)) || (!_isUpdateMode && createDesktop))
+                    shortcutWarnings.Add(CreateShortcut(desktopLnk, _installedExePath, targetDir, iconPath, desc));
+                if ((_isUpdateMode && File.Exists(startMenuLnk)) || (!_isUpdateMode && createStartMenu))
+                    shortcutWarnings.Add(CreateShortcut(startMenuLnk, _installedExePath, targetDir, iconPath, desc));
+                string warningText = string.Join(Environment.NewLine, shortcutWarnings.Where(w => !string.IsNullOrEmpty(w)));
 
                 SetStatus(_isUpdateMode ? L("upd_done") : L("inst_done"), 100);
                 _lblProgress.ForeColor = AccentEmerald;
@@ -1663,12 +1655,14 @@ namespace SoloVoiceSetup
                 _btnCancel.Visible = false;
                 _btnInstall.Location = new Point(454, _btnInstall.Location.Y);
                 _chkLaunchAfter.Enabled = true;
+                if (!string.IsNullOrEmpty(warningText))
+                    MessageBox.Show(this, L("inst_done") + Environment.NewLine + Environment.NewLine + warningText, Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
             {
-                SetStatus(ex.Message, 0);
+                SetStatus(ex.GetBaseException().Message, 0);
                 _lblProgress.ForeColor = Color.FromArgb(244, 63, 94);
-                MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(this, ex.GetBaseException().Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 SetControlsEnabled(true);
             }
         }
@@ -1790,26 +1784,40 @@ namespace SoloVoiceSetup
             });
         }
 
-        internal static void CreateShortcut(string lnkPath, string targetExe, string workingDir, string iconPath, string description)
+        // A shell shortcut is optional. An inaccessible or redirected Desktop must not turn a completed installation into a failure.
+        internal static string CreateShortcut(string lnkPath, string targetExe, string workingDir, string iconPath, string description)
         {
-            Type shellType = Type.GetTypeFromProgID("WScript.Shell");
-            if (shellType == null) return;
-
-            object shell = Activator.CreateInstance(shellType);
+            object shell = null;
+            object shortcut = null;
             try
             {
-                object shortcut = shellType.InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, shell, new object[] { lnkPath });
+                Type shellType = Type.GetTypeFromProgID("WScript.Shell");
+                if (shellType == null) throw new InvalidOperationException("WScript.Shell is unavailable.");
+                if (string.IsNullOrEmpty(Path.GetDirectoryName(lnkPath)) || !Directory.Exists(Path.GetDirectoryName(lnkPath)))
+                    throw new DirectoryNotFoundException("Shortcut destination is unavailable.");
+                shell = Activator.CreateInstance(shellType);
+                shortcut = shellType.InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, shell, new object[] { lnkPath });
                 Type scType = shortcut.GetType();
                 scType.InvokeMember("TargetPath", BindingFlags.SetProperty, null, shortcut, new object[] { targetExe });
                 scType.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, shortcut, new object[] { workingDir });
                 scType.InvokeMember("IconLocation", BindingFlags.SetProperty, null, shortcut, new object[] { iconPath + ",0" });
                 scType.InvokeMember("Description", BindingFlags.SetProperty, null, shortcut, new object[] { description });
                 scType.InvokeMember("Save", BindingFlags.InvokeMethod, null, shortcut, null);
-                Marshal.FinalReleaseComObject(shortcut);
+                if (!File.Exists(lnkPath)) throw new IOException("The shortcut was not saved.");
+                return null;
+            }
+            catch (Exception ex)
+            {
+                string warning = "Shortcut " + lnkPath + ": " + ex.GetBaseException().Message;
+                Trace.WriteLine(warning);
+                return warning;
             }
             finally
             {
-                Marshal.FinalReleaseComObject(shell);
+                if (shortcut != null && Marshal.IsComObject(shortcut))
+                    try { Marshal.FinalReleaseComObject(shortcut); } catch { }
+                if (shell != null && Marshal.IsComObject(shell))
+                    try { Marshal.FinalReleaseComObject(shell); } catch { }
             }
         }
 
